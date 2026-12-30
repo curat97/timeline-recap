@@ -1,0 +1,17 @@
+# Never publish a real Timeline export: no .json files, except the two kinds below
+*.json
+*.JSON
+!data/countries.json
+!samples/android.json
+!samples/iphone.json
+*.zip
+
+# Made by build.py --full (about 25 MB)
+dist/
+
+# Original satellite pictures, see tools/make_tiles.py
+originals/
+
+__pycache__/
+.DS_Store
+Thumbs.db

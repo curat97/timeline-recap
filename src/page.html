@@ -1,0 +1,177 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-%%FINGERPRINT%%'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>My year</title>
+  <style>%%STYLE%%</style>
+</head>
+<body>
+  <main>
+    <div id="lang" role="group" aria-label="Language / Lingua">
+      <button data-lang="en" lang="en">English</button>
+      <button data-lang="it" lang="it">Italiano</button>
+    </div>
+    <section id="start">
+      <h1>My year</h1>
+      <p class="sub">A recap of the year from your Google Maps Timeline</p>
+      <p id="nojs"><b>Se leggi questo messaggio, la pagina è aperta in un'anteprima e non può caricare file.</b> Su computer: scaricala e aprila con Chrome, Edge o Firefox. Su iPhone il file non si può usare direttamente: serve il link alla pagina online, da aprire in Safari, oppure un computer.<br>
+        <span lang="en">If you can read this, the page is open in a preview and cannot load files. On a computer, download it and open it in Chrome, Edge or Firefox. On an iPhone the file cannot be used directly: you need a link to the page online, opened in Safari, or a computer.</span></p>
+      <div id="drop">
+        <button class="primary" id="pick">Choose your Timeline file</button>
+        <p class="sub">or drop the file here</p>
+      </div>
+      <input type="file" id="file" hidden>
+      <div id="msg" role="status" hidden></div>
+      <p>Your file is read inside this page and isn't sent anywhere. The page works with your internet turned off.</p>
+      <h2>Exporting from Android</h2>
+      <ol>
+        <li>Open Settings, then Location, then Location services, then Timeline.</li>
+        <li>Tap Export Timeline data and save the file.</li>
+        <li>If this page is open on another device, copy the file there by USB cable.</li>
+      </ol>
+      <h2>Exporting from iPhone</h2>
+      <ol>
+        <li>Open Google Maps, tap your profile picture, then Your Timeline.</li>
+        <li>Tap the three dots, then Location and privacy settings, then Export Timeline data.</li>
+        <li>Save it in the Files app. If this page is open on another device, copy the file there by cable or AirDrop.</li>
+      </ol>
+    </section>
+    <section id="app" hidden>
+      <div class="top">
+        <div>
+          <h1>My {0}</h1>
+          <p class="sub" id="cover"></p>
+        </div>
+        <button id="again">Open another file</button>
+      </div>
+      <div id="filter" role="group" aria-label="Period"></div>
+      <div class="card hero">
+        <div>
+          <div class="big" id="km"></div>
+          <p class="sub" id="kmsub"></p>
+        </div>
+        <div class="tiles" id="tiles"></div>
+      </div>
+      <div class="grid">
+        <div class="card wide">
+          <h2>Where you went</h2>
+          <div class="legend" id="maplegend"></div>
+          <div id="mapbox">
+            <canvas id="base"></canvas>
+            <canvas id="over" tabindex="0" role="img" aria-label="Map of routes and places. Arrow keys pan, plus and minus zoom."></canvas>
+            <div id="zoom">
+              <button id="zin" aria-label="Zoom in">+</button>
+              <button id="zout" aria-label="Zoom out">−</button>
+              <button id="zfit">Fit</button>
+              <button id="zhome">Home</button>
+              <button id="sat" aria-pressed="false">Satellite</button>
+              <button id="fs" aria-pressed="false">Full screen</button>
+            </div>
+            <div id="where" hidden></div>
+          </div>
+          <div id="play">
+            <button id="pbtn">Play</button>
+            <button id="follow" aria-pressed="false">Follow</button>
+            <input type="range" id="scrub" min="0" max="1000" value="1000" aria-label="Show routes up to this date">
+            <label id="speedl">
+              <span>Speed</span>
+              <select id="speed" aria-label="Playback speed">
+                <option value="0.25"></option>
+                <option value="0.5"></option>
+                <option value="1" selected></option>
+                <option value="2"></option>
+                <option value="4"></option>
+                <option value="8"></option>
+              </select>
+            </label>
+            <span id="playDate"></span>
+          </div>
+        </div>
+        <div class="card wide" id="daycard" hidden>
+          <div class="top">
+            <h2 id="dayname"></h2>
+            <div>
+              <button id="dprev">Previous day</button>
+              <button id="dnext">Next day</button>
+            </div>
+          </div>
+          <table id="daylist"></table>
+        </div>
+        <div class="card wide">
+          <h2>Italy or abroad</h2>
+          <p class="sub">Time spent on each side of the border, based on the places you stopped at</p>
+          <div class="split" id="isplit"></div>
+          <div class="legend" id="ileg"></div>
+          <div class="calwrap">
+            <svg id="rib"></svg>
+          </div>
+          <h3>Stays abroad</h3>
+          <div class="scroll">
+            <table id="stays"></table>
+          </div>
+        </div>
+        <div class="card wide">
+          <h2 id="hc">Every day of the year</h2>
+          <p class="sub">Distance travelled per day. Select a day to see it.</p>
+          <div class="calwrap">
+            <svg id="cal"></svg>
+          </div>
+          <div class="legend" id="callegend"></div>
+        </div>
+        <div class="card">
+          <h2 id="hg">On the ground, by month</h2>
+          <p class="sub">Kilometres, without flights</p>
+          <div id="mground"></div>
+        </div>
+        <div class="card">
+          <h2 id="ha">In the air, by month</h2>
+          <p class="sub">Kilometres flown</p>
+          <div id="mair"></div>
+        </div>
+        <div class="card wide">
+          <h2>Trips away from home</h2>
+          <p class="sub">Nights spent more than 50 km from home</p>
+          <div class="scroll">
+            <table id="trips"></table>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Where your time went</h2>
+          <div class="split" id="split"></div>
+          <table id="splitt"></table>
+        </div>
+        <div class="card">
+          <h2>Getting around</h2>
+          <table id="modes"></table>
+        </div>
+        <div class="card wide">
+          <h2>Places you spent time</h2>
+          <p class="sub">Besides home and work. Google's export has no place names, so click a name to write your own. Names are saved only in this browser.</p>
+          <table id="places"></table>
+          <p style="margin-top:12px">
+            <button id="more">Show more</button>
+            <button id="forget">Forget saved names</button></p>
+        </div>
+        <div class="card">
+          <h2>Countries</h2>
+          <table id="countries"></table>
+        </div>
+        <div class="card">
+          <h2>Records</h2>
+          <table id="records"></table>
+        </div>
+      </div>
+      <p class="sub" style="margin-top:20px">Distances and transport types are Google's estimates. Map: Natural Earth. Satellite: NASA Blue Marble.</p>
+      %%CREDIT%%
+    </section>
+  </main>
+  <div id="tip" hidden></div>
+  <script type="application/json" id="topo">%%WORLD_MAP%%</script>
+  <script type="application/json" id="cities">%%CITIES%%</script>
+  %%SATELLITE%%
+  <script>%%SCRIPT%%</script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+country code;name on the map;Italian name
+IT;Rome;Roma
+IT;Milan;Milano
+IT;Naples;Napoli
+IT;Turin;Torino
+IT;Florence;Firenze
+IT;Genoa;Genova
+IT;Venice;Venezia
+AT;Salzburg;Salisburgo
+GB;London;Londra
+GB;Edinburgh;Edimburgo
+FR;Paris;Parigi
+FR;Marseille;Marsiglia
+FR;Lyon;Lione
+FR;Nice;Nizza
+FR;Toulouse;Tolosa
+FR;Strasbourg;Strasburgo
+DE;Berlin;Berlino
+DE;Hamburg;Amburgo
+DE;Munich;Monaco di Baviera
+DE;Cologne;Colonia
+DE;Frankfurt;Francoforte
+DE;Stuttgart;Stoccarda
+DE;Dresden;Dresda
+DE;Leipzig;Lipsia
+DE;Nuremberg;Norimberga
+DE;Nürnberg;Norimberga
+DE;Bremen;Brema
+DE;Freiburg;Friburgo
+DE;Mainz;Magonza
+DE;Regensburg;Ratisbona
+DE;Göttingen;Gottinga
+ES;Barcelona;Barcellona
+ES;Seville;Siviglia
+ES;Zaragoza;Saragozza
+ES;Córdoba;Cordova
+ES;Málaga;Malaga
+PT;Lisbon;Lisbona
+CH;Zürich;Zurigo
+CH;Geneva;Ginevra
+CH;Bern;Berna
+CH;Basel;Basilea
+CH;Lausanne;Losanna
+CH;Lucerne;Lucerna
+CH;Luzern;Lucerna
+BE;Brussels;Bruxelles
+BE;Antwerpen;Anversa
+BE;Antwerp;Anversa
+BE;Gent;Gand
+BE;Ghent;Gand
+BE;Liège;Liegi
+NL;The Hague;L'Aia
+LU;Luxembourg;Lussemburgo
+DK;København;Copenaghen
+DK;Copenhagen;Copenaghen
+SE;Stockholm;Stoccolma
+CZ;Prague;Praga
+PL;Warsaw;Varsavia
+PL;Kraków;Cracovia
+PL;Krakow;Cracovia
+PL;Gdansk;Danzica
+PL;Gdańsk;Danzica
+PL;Wroclaw;Breslavia
+PL;Wrocław;Breslavia
+PL;Lódz;Łódź
+SI;Ljubljana;Lubiana
+HR;Zagreb;Zagabria
+HR;Rijeka;Fiume
+HR;Split;Spalato
+HR;Zadar;Zara
+RS;Belgrade;Belgrado
+RO;Bucharest;Bucarest
+GR;Athens;Atene
+GR;Thessaloniki;Salonicco
+GR;Patra;Patrasso
+TR;İzmir;Smirne
+RU;Moscow;Mosca
+RU;St. Petersburg;San Pietroburgo
+UA;Kyiv;Kiev
+UA;Lviv;Leopoli
+IE;Dublin;Dublino
+SY;Damascus;Damasco
+IL;Jerusalem;Gerusalemme
+SA;Riyadh;Riad
+SA;Makkah;La Mecca
+SA;Mecca;La Mecca
+IR;Tehran;Teheran
+EG;Cairo;Il Cairo
+EG;Alexandria;Alessandria d'Egitto
+DZ;Algiers;Algeri
+TN;Tunis;Tunisi
+MA;Marrakesh;Marrakech
+MA;Tangier;Tangeri
+ZA;Cape Town;Città del Capo
+ET;Addis Ababa;Addis Abeba
+CN;Beijing;Pechino
+CN;Guangzhou;Canton
+IN;New Delhi;Nuova Delhi
+IN;Kolkata;Calcutta
+KR;Seoul;Seul
+CU;Havana;L'Avana
+MX;Mexico City;Città del Messico
+GT;Guatemala;Città del Guatemala
+GT;Guatemala City;Città del Guatemala
+PA;Panama City;Panama
+VA;Vatican City;Città del Vaticano
+KW;Kuwait;Al Kuwait
+KW;Kuwait City;Al Kuwait
+US;Philadelphia;Filadelfia
+BR;São Paulo;San Paolo
+CL;Santiago;Santiago del Cile
+DJ;Djibouti;Gibuti
+SO;Mogadishu;Mogadiscio
+SD;Khartoum;Khartum
